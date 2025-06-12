@@ -5,7 +5,8 @@
 
 **1.1 QUESTION AND ANSWER**
 ![chrome_7mMTyaYGDp](https://github.com/user-attachments/assets/ee1be4a3-decc-435d-84ee-0111d9eb1b4f)
-**1.2 BASIC SURVEY AND REQUIREMENTS
+**1.2 BASIC SURVEY AND REQUIREMENTS**
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -143,6 +144,7 @@ SL.NO | OBJECTIVES IDENTIFIED
 </body>
 
 </html>
+
 **Problem definition version 1.1**
 Design and develop a mechanism-based robot (Mechanism Bot) that can demonstrate mechanical motion using linkages, gears, or cams, with the ability to follow a specific path or perform a set of physical tasks for educational or demonstration purposes.
 
@@ -311,6 +313,8 @@ SL.NO | FUNCTION IDENTIFIED
 </body>
 
 </html>
+
+
 **PROBLEM DEFINITION VERSION 1.3*
 Design a Mechanism Bot that demonstrates how mechanical motion systems can be used to detect and respond to obstacles. The bot should incorporate simple mechanisms like levers, cams, or spring-based trigger systems to change direction or stop when it encounters a physical barrier. The purpose is to illustrate how mechanical components alone (with minimal electronics) can solve real-world navigation challenges, making the bot suitable for basic robotics education or mechanical exhibitions.
 
