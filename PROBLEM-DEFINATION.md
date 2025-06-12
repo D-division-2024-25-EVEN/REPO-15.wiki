@@ -148,6 +148,7 @@ SL.NO | OBJECTIVES IDENTIFIED
 </html>
 
 **Problem definition version 1.1**
+
 Design and develop a mechanism-based robot (Mechanism Bot) that can demonstrate mechanical motion using linkages, gears, or cams, with the ability to follow a specific path or perform a set of physical tasks for educational or demonstration purposes.
 
 **1.4 IDENTIFY CONSTARINTS**
@@ -230,6 +231,7 @@ SL.NO | CONSTRAINTS IDENTIFIED
 </html>
 
 **PROBLEM DEFINITION VERSION 1.2**
+
 Develop a mechanism-based bot capable of creating geometric or artistic patterns on a flat surface using pen or marker attachments. The bot should convert rotary motion into linear or oscillatory motion using linkages, cams, or gear systems. It should function automatically after activation, allowing students to visually understand how mechanical systems can be used in creative tasks like drawing. The bot should emphasize design simplicity, motion accuracy, and mechanical creativity.
 
 
