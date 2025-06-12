@@ -5,6 +5,7 @@
 
 **1.1 QUESTION AND ANSWER**
 ![chrome_7mMTyaYGDp](https://github.com/user-attachments/assets/ee1be4a3-decc-435d-84ee-0111d9eb1b4f)
+
 **1.2 BASIC SURVEY AND REQUIREMENTS**
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
