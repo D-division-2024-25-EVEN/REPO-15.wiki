@@ -320,6 +320,8 @@ SL.NO | FUNCTION IDENTIFIED
 </html>
 
 
-**PROBLEM DEFINITION VERSION 1.3*
+**PROBLEM DEFINITION VERSION 1.3**
+
+
 Design a Mechanism Bot that demonstrates how mechanical motion systems can be used to detect and respond to obstacles. The bot should incorporate simple mechanisms like levers, cams, or spring-based trigger systems to change direction or stop when it encounters a physical barrier. The purpose is to illustrate how mechanical components alone (with minimal electronics) can solve real-world navigation challenges, making the bot suitable for basic robotics education or mechanical exhibitions.
 
