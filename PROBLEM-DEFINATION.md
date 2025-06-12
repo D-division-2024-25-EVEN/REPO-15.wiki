@@ -75,6 +75,7 @@ SL.NO | OBSERVATION FROM SURVEYS | REQUIREMENTS
 </body>
 
 </html>
+
 **1.3 IDENTIFYING CLIENT'S OBJECTIVES**
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -227,8 +228,11 @@ SL.NO | CONSTRAINTS IDENTIFIED
 </body>
 
 </html>
+
 **PROBLEM DEFINITION VERSION 1.2**
 Develop a mechanism-based bot capable of creating geometric or artistic patterns on a flat surface using pen or marker attachments. The bot should convert rotary motion into linear or oscillatory motion using linkages, cams, or gear systems. It should function automatically after activation, allowing students to visually understand how mechanical systems can be used in creative tasks like drawing. The bot should emphasize design simplicity, motion accuracy, and mechanical creativity.
+
+
 **1.5 ESTABLISH FUNCTIONS**
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
